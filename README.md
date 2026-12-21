@@ -131,6 +131,7 @@ Sibling repositories: [analog-inspection](https://github.com/amiaopensource/anal
 - [Audacity](https://www.audacityteam.org/): Free open source digital audio workstation. Supports recording and editing of audio.
 - [Audiogrep](https://antiboredom.github.io/audiogrep/): Transcribes audio files and then creates "audio supercuts" based on search phrases. It uses [CMU Pocketsphinx](https://cmusphinx.github.io/) for speech-to-text and [pydub](https://pydub.com/) to stitch things together.
 - [Aurora](https://github.com/RockefellerArchiveCenter/aurora): Aurora is a Django web application that can receive, virus check and validate transfers of digital archival records, and allows archivists to appraise and accession those records.  
+- [BitMatch](https://github.com/BitmatchApp/Bitmatch): Copies files from camera cards to multiple drives on macOS, verifies each copy with SHA-256 and can write ASC MHL inventories for later fixity checks.
 - [BWF MetaEdit](https://mediaarea.net/BWFMetaEdit): Allows the embedding of BWF metadata in WAV files.
 - [ClairMeta](https://github.com/Ymagis/ClairMeta): a python package for Digital Cinema Package (DCP) probing and checking.
 - [Digital Media Log](https://github.com/RockefellerArchiveCenter/dm_log): A Rails app that uses ArchivesSpace's API to quickly inventory digital media items and log disk imaging.
